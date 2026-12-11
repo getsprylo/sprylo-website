@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sprylo: AI sales assistant for GCC real estate</title>
+<meta name="claude:search" content="Marketing website for sprylo, an AI sales assistant that answers real estate leads on WhatsApp within 60 seconds. A petrol-green and mint landing page with a chat mock-up, a night-time lead timeline, how-it-works steps, an agent handoff card, FAQ and contact buttons. A SaaS product landing page.">
+<meta name="description" content="sprylo answers every real estate lead on WhatsApp within 60 seconds, day or night, qualifies the buyer and hands them to your agents. Built for agencies across the GCC.">
+<link rel="canonical" href="https://getsprylo.com/">
+<meta name="theme-color" content="#0B3B3C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="sprylo">
+<meta property="og:title" content="sprylo: every lead answered in 60 seconds">
+<meta property="og:description" content="An AI sales assistant that answers every property lead on WhatsApp within 60 seconds, qualifies the buyer and hands them to your agents.">
+<meta property="og:url" content="https://getsprylo.com/">
+<meta property="og:image" content="https://getsprylo.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="artifact-thumbnail" href="assets/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"sprylo","url":"https://getsprylo.com/","logo":"https://getsprylo.com/assets/icon-512.png","email":"info@getsprylo.com","telephone":"+90 532 302 34 08","sameAs":["https://www.linkedin.com/company/sprylo/"],"description":"AI sales assistant that answers real estate leads on WhatsApp within 60 seconds for agencies across the GCC."}</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="watch" viewBox="0 0 70 82"><rect x="29" y="2" width="12" height="10" rx="3" fill="currentColor"/><circle cx="35" cy="47" r="27" fill="none" stroke="currentColor" stroke-width="14"/><line x1="35" y1="47" x2="47" y2="35" stroke="var(--hand,#5CE1B9)" stroke-width="9" stroke-linecap="round"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.2 3.6c-.5.4-1.3.1-1.3-.6V16H6.5A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="sprylo home">spryl<svg aria-hidden="true"><use href="#watch"/></svg></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#trust">Trust</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-mint" href="#contact">Book a demo</a>
+  </div>
+</header>
+
+<main id="top">
+
+<style>
+.hero{background:radial-gradient(900px 520px at 85% 30%,rgba(92,225,185,.14),transparent 70%),var(--petrol);color:var(--on-dark);padding-top:clamp(48px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1 em{font-style:normal;color:var(--mint)}
+.hero .lede{margin:22px 0 32px;color:var(--on-dark-muted)}
+.hero .src{margin-top:28px;font-size:15px;color:var(--on-dark-muted)}
+.hero .src b{color:var(--on-dark);font-weight:700}
+.phone{background:var(--petrol-3);border:1px solid rgba(92,225,185,.22);border-radius:30px;padding:22px 20px 20px;box-shadow:0 30px 60px rgba(0,0,0,.28);max-width:460px;justify-self:end;width:100%}
+.ph-top{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid rgba(243,247,245,.08);margin-bottom:16px}
+.av{width:40px;height:40px;border-radius:50%;background:var(--petrol);border:1px solid rgba(92,225,185,.45);display:grid;place-items:center;color:var(--on-dark);flex:none}
+.av svg{width:18px;height:21px}
+.ph-top b{display:block;font-size:16px}
+.ph-top span{font-size:13px;color:var(--on-dark-muted)}
+.day{text-align:center;font-size:13px;color:var(--on-dark-muted);margin:4px 0 12px}
+.msg{font-size:15px;line-height:1.45;padding:10px 14px 8px;border-radius:16px;max-width:86%;margin-bottom:10px;position:relative}
+.msg small{display:block;text-align:right;font-size:12px;opacity:.65;margin-top:2px}
+.in{background:rgba(243,247,245,.09);border-top-left-radius:4px}
+.out{background:var(--mint);color:var(--petrol);margin-left:auto;border-top-right-radius:4px;font-weight:600}
+.typing{display:inline-flex;gap:4px;padding:12px 14px;background:rgba(243,247,245,.09);border-radius:16px;border-top-left-radius:4px}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--on-dark-muted);animation:blink 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
+.ph-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:6px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(92,225,185,.14);color:var(--mint);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:700;white-space:nowrap}
+.pill svg{width:13px;height:15px;color:var(--mint);--hand:var(--on-dark)}
+.note{font-size:13px;color:var(--on-dark-muted)}
+.hero-base{height:clamp(48px,6vw,88px)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.phone{justify-self:start}}
+</style>
+<section class="hero band" style="padding-bottom:0">
+  <div class="wrap">
+    <div>
+      <h1>Every lead answered in <em>60&nbsp;seconds.</em></h1>
+      <p class="lede">sprylo is an AI sales assistant for real estate agencies. It replies to every new lead on WhatsApp within a minute, day or night, qualifies the buyer and hands them to your agents with a short summary.</p>
+      <div class="btns">
+        <a class="btn btn-mint" href="https://wa.me/905323023408?text=Hi%20sprylo%2C%20I%27d%20like%20to%20book%20a%20demo." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#chat"/></svg>Book a demo on WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:info@getsprylo.com?subject=Demo%20request"><svg aria-hidden="true"><use href="#mail"/></svg>Email us</a>
+      </div>
+      <p class="src">Built for the leads you already pay for: <b>Property Finder, Bayut, Dubizzle</b> and <b>Meta ads</b>.</p>
+    </div>
+    <div class="phone" role="img" aria-label="Example WhatsApp conversation: a buyer asks about a Dubai Marina apartment at 02:14 and sprylo replies within 42 seconds, then offers a call with an agent.">
+      <div class="ph-top">
+        <div class="av"><svg aria-hidden="true"><use href="#watch"/></svg></div>
+        <div><b>Your agency</b><span>Assistant by sprylo · online</span></div>
+      </div>
+      <div class="day">Today, 02:14 GST</div>
+      <div class="msg in">Hi, is the 2-bedroom in Dubai Marina still available? My budget is around AED 2.4M.<small>02:14</small></div>
+      <div class="msg out">Yes, it's available. Is this a home for you, or an investment?<small>02:14</small></div>
+      <div class="msg in">Investment. I'm in London and want to buy in the next 3 months.<small>02:16</small></div>
+      <div class="msg out">Thanks. Shall I set up a call with one of our agents tomorrow morning? I'll pass on everything you've told me.<small>02:16</small></div>
+      <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="ph-foot"><span class="pill"><svg aria-hidden="true"><use href="#watch"/></svg>First reply in 0:42</span><span class="note">Example conversation</span></div>
+    </div>
+  </div>
+  <div class="hero-base"></div>
+</section>
+
+<style>
+.night .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:start}
+.tl{border-top:2px solid var(--petrol)}
+.tl-row{display:grid;grid-template-columns:5.2em minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.tl-head{font-size:14px;font-weight:700;color:var(--muted);padding:12px 0}
+.tl-t{font-size:26px;font-weight:800;letter-spacing:-.02em;color:var(--petrol);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tl-what{font-size:16px}
+.no{color:#9A3B2E;font-weight:700;font-size:15px}
+.yes{color:var(--mint-ink);font-weight:700;font-size:15px}
+.tl-end .tl-what{font-weight:700}
+.night .head{position:sticky;top:110px}
+@media(max-width:900px){.night .head{position:static}}
+.night .cap{margin-top:14px;font-size:13px;color:var(--muted)}
+@media(max-width:900px){.night .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.tl-head{display:none}.tl-row{grid-template-columns:4.4em minmax(0,1fr);gap:4px 14px}.tl-t{grid-row:span 3;font-size:22px}.no::before{content:"Without sprylo: ";color:var(--muted);font-weight:500}.yes::before{content:"With sprylo: ";color:var(--muted);font-weight:500}}
+</style>
+<section class="band night" aria-labelledby="night-h">
+  <div class="wrap">
+    <div class="head" style="margin-bottom:0">
+      <h2 id="night-h">Your leads don't wait until morning.</h2>
+      <p class="lede">Many buyers in the Gulf are international investors. They enquire when it suits them, often hours after your office has closed, and they rarely enquire with just one agency. The first agency to reply usually starts the conversation.</p>
+    </div>
+    <div>
+      <div class="tl" role="table" aria-label="Example night of leads">
+        <div class="tl-row tl-head" role="row"><span role="columnheader">Time</span><span role="columnheader">What happens</span><span role="columnheader">Without sprylo</span><span role="columnheader">With sprylo</span></div>
+        <div class="tl-row" role="row"><span class="tl-t" role="cell">18:00</span><span class="tl-what" role="cell">Office closes. Agents head home.</span><span role="cell"></span><span role="cell"></span></div>
+        <div class="tl-row" role="row"><span class="tl-t" role="cell">23:40</span><span class="tl-what" role="cell">A buyer in London asks about a villa in Dubai Hills.</span><span class="no" role="cell">Waits until 09:00</span><span class="yes" role="cell">Answered in under a minute</span></div>
+        <div class="tl-row" role="row"><span class="tl-t" role="cell">02:14</span><span class="tl-what" role="cell">A buyer in Mumbai asks about an off-plan apartment.</span><span class="no" role="cell">Waits until 09:00</span><span class="yes" role="cell">Answered and qualified</span></div>
+        <div class="tl-row" role="row"><span class="tl-t" role="cell">06:30</span><span class="tl-what" role="cell">A buyer in Riyadh enquires before work.</span><span class="no" role="cell">Waits until 09:00</span><span class="yes" role="cell">Call with an agent requested</span></div>
+        <div class="tl-row tl-end" role="row"><span class="tl-t" role="cell">09:00</span><span class="tl-what" role="cell">Your agents start their day.</span><span class="no" role="cell">Three cold leads</span><span class="yes" role="cell">Three warm buyers with a summary</span></div>
+      </div>
+      <p class="cap">Example night, for illustration.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px 28px;display:grid;gap:12px;align-content:start}
+.ico{width:52px;height:52px;border-radius:14px;background:var(--petrol);color:var(--mint);display:grid;place-items:center}
+.ico svg{width:26px;height:26px}
+.step p{color:var(--muted);font-size:16px}
+.step .k{font-size:14px;font-weight:700;color:var(--mint-ink)}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band paper" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="how-h">How sprylo works</h2>
+      <p class="lede">We set sprylo up with your team, using your listings and your rules. From then on, every new lead gets the same fast, careful first reply.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7H6a3 3 0 0 0 0 6h3M15 7h3a3 3 0 0 1 0 6h-3M8 10h8"/></svg></div>
+        <span class="k">Step one</span><h3>Connect</h3>
+        <p>We connect sprylo to your WhatsApp Business number and load your listings, prices, payment plans and handoff rules.</p>
+      </div>
+      <div class="step">
+        <div class="ico"><svg viewBox="0 0 70 82" aria-hidden="true" style="width:22px;height:26px;--hand:var(--on-dark)"><use href="#watch"/></svg></div>
+        <span class="k">Step two</span><h3>Reply</h3>
+        <p>When a new lead messages you, sprylo replies within 60 seconds, at any hour, in a tone that fits your agency.</p>
+      </div>
+      <div class="step">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg></div>
+        <span class="k">Step three</span><h3>Qualify</h3>
+        <p>It asks what your agents would ask: budget, off-plan or ready, home or investment, and when the buyer wants to move.</p>
+      </div>
+      <div class="step">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h12M13 7l5 5-5 5"/></svg></div>
+        <span class="k">Step four</span><h3>Hand off</h3>
+        <p>When the buyer is ready, sprylo passes them to the right agent with a summary, so nobody has to ask the same questions twice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.feat .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 18px 40px rgba(11,59,60,.08)}
+.card-top{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.card-top .av{background:var(--petrol)}
+.card-top b{display:block}
+.card-top span{font-size:13px;color:var(--muted)}
+.tag{margin-left:auto;background:#E3F6EF;color:var(--mint-ink);font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;font-size:15px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;font-weight:700}
+.card .next{margin-top:18px;padding:14px 16px;border-radius:14px;background:var(--paper);font-size:15px}
+.card .cap{margin-top:12px;font-size:13px;color:var(--muted)}
+.fl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px;margin-top:8px}
+.fl h3{font-size:18px;margin-bottom:6px;display:flex;gap:10px;align-items:center}
+.fl h3 svg{width:20px;height:20px;color:var(--mint-ink);flex:none}
+.fl p{color:var(--muted);font-size:16px}
+@media(max-width:900px){.feat .wrap{grid-template-columns:minmax(0,1fr)}.feat .card{order:2}}
+@media(max-width:560px){.fl{grid-template-columns:minmax(0,1fr)}.card-top{flex-wrap:wrap}.card-top .tag{margin-left:52px}}
+</style>
+<section class="band feat" id="features" aria-labelledby="feat-h">
+  <div class="wrap">
+    <div class="card" role="img" aria-label="Example handoff summary sent to an agent: buyer details, budget, purpose, timeline and next step.">
+      <div class="card-top">
+        <div class="av"><svg aria-hidden="true"><use href="#watch"/></svg></div>
+        <div><b>New qualified buyer</b><span>For: Sara, Sales team · 02:17 GST</span></div>
+        <span class="tag">Ready for a call</span>
+      </div>
+      <dl class="kv">
+        <dt>Listing</dt><dd>2-bedroom, Dubai Marina</dd>
+        <dt>Budget</dt><dd class="nowrap">AED 2.4M</dd>
+        <dt>Purpose</dt><dd>Investment</dd>
+        <dt>Timeline</dt><dd>Within 3 months</dd>
+        <dt>Based in</dt><dd>London</dd>
+        <dt>Language</dt><dd>English</dd>
+      </dl>
+      <p class="next"><b>Next step:</b> buyer asked for a call tomorrow between 10:00 and 12:00 GST.</p>
+      <p class="cap">Example handoff summary.</p>
+    </div>
+    <div>
+      <div class="head">
+        <h2 id="feat-h">Your agents get buyers, not cold numbers.</h2>
+        <p class="lede">sprylo does the first reply and the first questions. Your agents step in when there's a real buyer to talk to.</p>
+      </div>
+      <div class="fl">
+        <div><h3><svg viewBox="0 0 70 82" aria-hidden="true" style="--hand:var(--mint-ink)"><use href="#watch"/></svg>Replies within 60 seconds</h3><p>Every lead, every night, weekends and holidays included.</p></div>
+        <div><h3><svg aria-hidden="true"><use href="#chat"/></svg>WhatsApp first</h3><p>Buyers get answers on the channel most of them already use.</p></div>
+        <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Qualifies every buyer</h3><p>Budget, property type, off-plan or ready, purpose and timeline.</p></div>
+        <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg>Your listings only</h3><p>Answers come from the listings and information your agency approves.</p></div>
+        <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h12M13 7l5 5-5 5"/></svg>Clean handoff</h3><p>The agent gets a short summary, so the buyer never repeats themselves.</p></div>
+        <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg>No invented numbers</h3><p>No made-up prices, payment plans or ROI figures. Ever.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.trust .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
+.never{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.never li{display:flex;gap:14px;align-items:center;font-size:18px;font-weight:700}
+.never li span{text-decoration:line-through;text-decoration-color:var(--mint);text-decoration-thickness:2px}
+.x{width:30px;height:30px;border-radius:50%;background:rgba(92,225,185,.14);display:grid;place-items:center;flex:none}
+.x svg{width:14px;height:14px;color:var(--mint)}
+.trust .after{margin-top:28px;color:var(--on-dark-muted);max-width:560px}
+.trust .phone{justify-self:end}
+@media(max-width:900px){.trust .wrap{grid-template-columns:minmax(0,1fr)}.trust .phone{justify-self:start}}
+</style>
+<section class="band dark trust" id="trust" aria-labelledby="trust-h">
+  <div class="wrap">
+    <div>
+      <h2 id="trust-h">Fast is good. Fast and wrong is worse.</h2>
+      <p class="lede" style="margin-top:18px">In real estate, one wrong number in a WhatsApp message can cost a deal. So sprylo is built to never guess.</p>
+      <ul class="never">
+        <li><span class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><span>Quote a price that isn't in your listings</span></li>
+        <li><span class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><span>Invent a payment plan</span></li>
+        <li><span class="x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><span>Promise a rental yield or ROI figure</span></li>
+      </ul>
+      <p class="after">When a buyer asks something that isn't in your approved information, sprylo says so plainly and brings in one of your agents.</p>
+    </div>
+    <div class="phone" role="img" aria-label="Example: a buyer asks about rental yield and sprylo declines to guess, offering a call with an agent instead.">
+      <div class="ph-top">
+        <div class="av"><svg aria-hidden="true"><use href="#watch"/></svg></div>
+        <div><b>Your agency</b><span>Assistant by sprylo · online</span></div>
+      </div>
+      <div class="msg in">What rental yield can I expect from this apartment?<small>21:05</small></div>
+      <div class="msg out">I don't want to give you a number I can't stand behind. One of our agents can walk you through recent rental figures for this building. Shall I ask them to call you tomorrow?<small>21:05</small></div>
+      <div class="msg in">Yes, after 10 please.<small>21:06</small></div>
+      <div class="ph-foot"><span class="pill"><svg aria-hidden="true"><use href="#watch"/></svg>Handed to an agent</span><span class="note">Example conversation</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.who div{border-top:3px solid var(--petrol);padding-top:20px}
+.who h3{margin-bottom:10px}
+.who p{color:var(--muted);font-size:16px}
+.about{margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:var(--paper);border-radius:22px;padding:clamp(24px,4vw,40px)}
+.about .mark{width:84px;height:84px;border-radius:22px;background:var(--petrol);display:grid;place-items:center;color:var(--on-dark)}
+.about .mark svg{width:36px;height:42px}
+.about h3{font-size:22px;margin-bottom:8px}
+.about p{color:var(--muted);max-width:760px}
+@media(max-width:800px){.who{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" aria-labelledby="who-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="who-h">Built for the whole agency</h2>
+    </div>
+    <div class="who">
+      <div><h3>Agency owners</h3><p>More conversations from the lead budget you already spend on portals and ads, without adding night shifts.</p></div>
+      <div><h3>Sales managers</h3><p>The same fast, careful first reply on every lead, so no enquiry depends on who happens to be awake.</p></div>
+      <div><h3>Agents</h3><p>Warm buyers with their budget and timeline already known, so the first call is a real conversation.</p></div>
+    </div>
+    <div class="about">
+      <div class="mark"><svg aria-hidden="true"><use href="#watch"/></svg></div>
+      <div>
+        <h3>Made by people who know the job</h3>
+        <p>sprylo is built in Istanbul for agencies across the UAE, Saudi Arabia, Qatar and the wider GCC. Our founder worked as a real estate agent before starting sprylo, so the product is designed around how agents actually work: quick first replies, clear handoffs and no promises your agency can't keep.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:start}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;font-weight:700;font-size:18px;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:12px;height:12px;border-right:2.5px solid var(--petrol);border-bottom:2.5px solid var(--petrol);transform:rotate(45deg);flex:none;margin-top:-6px;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(-135deg);margin-top:6px}
+.faq details p{padding:0 0 22px;color:var(--muted);max-width:640px}
+@media(max-width:900px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band paper faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="faq-h">Questions agencies ask us</h2>
+      <p class="lede">Something else on your mind? Message us on WhatsApp or email <a href="mailto:info@getsprylo.com">info@getsprylo.com</a>.</p>
+    </div>
+    <div>
+      <details open><summary>Does sprylo replace my agents?</summary><p>No. sprylo handles the first reply and the first questions, at any hour. When a buyer is ready, it hands them to one of your agents with a summary. Your agents spend their time on buyers who want to talk.</p></details>
+      <details><summary>Which channel does it use?</summary><p>WhatsApp. Most buyers in the region already use it, and it's where agencies already talk to their leads.</p></details>
+      <details><summary>Where do its answers come from?</summary><p>Only from your listings and the information your agency approves. If the answer isn't there, sprylo says so and brings in an agent.</p></details>
+      <details><summary>Will it ever quote a price or ROI it isn't sure of?</summary><p>No. sprylo doesn't invent prices, payment plans or rental yields. Questions like these go to your agents.</p></details>
+      <details><summary>How does setup work?</summary><p>We set sprylo up together with your team: your WhatsApp Business number, your listings, the questions you want asked and the rules for handing buyers to agents. In the demo we'll give you a timeline for your agency.</p></details>
+      <details><summary>How much does it cost?</summary><p>Pricing depends on your lead volume and the size of your team. Message us and we'll send you a quote after a short demo.</p></details>
+      <details><summary>Which markets do you work with?</summary><p>Real estate agencies and developers in the UAE, Saudi Arabia, Qatar and the wider GCC.</p></details>
+      <details><summary>What happens to our data?</summary><p>We use your listings and your buyers' conversations only to run sprylo for your agency. Our <a href="privacy.html">Privacy Policy</a> explains the details.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{background:radial-gradient(800px 420px at 15% 100%,rgba(92,225,185,.16),transparent 70%),var(--petrol);color:var(--on-dark)}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+.cta p.lede{margin-top:14px;color:var(--on-dark-muted)}
+.cta .ways{margin-top:16px;font-size:15px;color:var(--on-dark-muted)}
+.cta .ways b{color:var(--on-dark)}
+@media(max-width:800px){.cta .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band cta" id="contact" aria-labelledby="cta-h">
+  <div class="wrap">
+    <div>
+      <h2 id="cta-h">See sprylo on your own listings.</h2>
+      <p class="lede">Send us a message and we'll show you a demo built on your agency's listings.</p>
+      <p class="ways">WhatsApp <b class="nowrap">+90 532 302 34 08</b> · Email <b>info@getsprylo.com</b></p>
+    </div>
+    <div class="btns">
+      <a class="btn btn-mint" href="https://wa.me/905323023408?text=Hi%20sprylo%2C%20I%27d%20like%20to%20book%20a%20demo." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#chat"/></svg>Book a demo on WhatsApp</a>
+      <a class="btn btn-ghost" href="mailto:info@getsprylo.com?subject=Demo%20request"><svg aria-hidden="true"><use href="#mail"/></svg>Email us</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot band" style="padding-block:56px 32px">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top" aria-label="sprylo home">spryl<svg aria-hidden="true"><use href="#watch"/></svg></a>
+      <p class="ftag">Every lead answered in 60 seconds. AI sales assistant for real estate agencies across the GCC.</p>
+    </div>
+    <div>
+      <h4>Product</h4>
+      <ul><li><a href="#how">How it works</a></li><li><a href="#features">Features</a></li><li><a href="#trust">Trust</a></li><li><a href="#faq">FAQ</a></li></ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul><li><a href="mailto:info@getsprylo.com">info@getsprylo.com</a></li><li><a href="https://wa.me/905323023408" target="_blank" rel="noopener">WhatsApp +90 532 302 34 08</a></li><li><a href="https://www.linkedin.com/company/sprylo/" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+    </div>
+    <div class="legal">
+      <span>© 2026 sprylo. Istanbul, Türkiye.</span>
+      <span><a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms of Use</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

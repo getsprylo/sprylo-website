@@ -1,0 +1,80 @@
+/* VOICE   occasion: a confident B2B product site for Gulf real estate agencies
+   IDEA    a WhatsApp conversation timed by a stopwatch: every section answers "how fast, and how safely"
+   PICTURE a phone-sized chat that shows a 02:14 lead answered in 0:42, then an agent handoff card
+   COLOUR  deep petrol #0B3B3C ground bands, white and #F3F7F5 paper, mint #5CE1B9 on dark, #1A7F62 on light
+   TYPE    Manrope 800 for titles, Manrope 500/700 for text (the logo's face)
+   LAYOUT  laptop: copy and chat side by side in a petrol hero; phone: title, chat, buttons stacked */
+
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(fonts/manrope-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(fonts/manrope-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(fonts/manrope-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(fonts/manrope-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(fonts/manrope-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(fonts/manrope-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+:root{color-scheme:light;--petrol:#0B3B3C;--petrol-2:#0E4849;--petrol-3:#082E2F;--mint:#5CE1B9;--mint-ink:#1A7F62;--paper:#F3F7F5;--white:#fff;--ink:#0B2526;--muted:#4A6566;--line:#D6E2DE;--on-dark:#F3F7F5;--on-dark-muted:rgba(243,247,245,.72);--radius:18px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:500 17px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img,svg{max-width:100%;display:block}
+a{color:var(--mint-ink);text-underline-offset:3px}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,64px)}
+h2{font-size:clamp(30px,4vw,46px)}
+h3{font-size:20px;line-height:1.25;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.dark{background:var(--petrol);color:var(--on-dark)}
+.dark a{color:var(--mint)}
+.paper{background:var(--paper)}
+.lede{font-size:clamp(18px,1.6vw,20px);color:var(--muted);max-width:640px}
+.dark .lede{color:var(--on-dark-muted)}
+.head{display:grid;gap:16px;margin-bottom:clamp(32px,5vw,56px);max-width:760px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:700 16px/1 Manrope,system-ui,sans-serif;text-decoration:none;border:2px solid transparent;transition:transform .15s ease,background-color .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.btn-mint{background:var(--mint);color:var(--petrol)}
+.btn-mint:hover{background:#7BE9C8}
+.btn-ghost{border-color:rgba(243,247,245,.35);color:var(--on-dark)}
+.btn-ghost:hover{border-color:var(--mint)}
+.btn-dark{background:var(--petrol);color:var(--on-dark)}
+.btn-dark:hover{background:var(--petrol-2)}
+.btn-line{border-color:var(--petrol);color:var(--petrol)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn svg{width:20px;height:20px;flex:none}
+.nowrap{white-space:nowrap}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(11,59,60,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(243,247,245,.08)}
+.top .wrap{display:flex;align-items:center;gap:24px;min-height:68px;padding-inline:max(5vw,16px)}
+.logo{display:inline-flex;align-items:baseline;color:var(--on-dark);text-decoration:none;font-weight:800;font-size:28px;letter-spacing:-1.2px;line-height:1}
+.logo svg{width:.6em;height:.7em;margin-left:1px}
+.nav{display:flex;gap:28px;margin-left:auto}
+.nav a{color:var(--on-dark-muted);text-decoration:none;font-weight:700;font-size:15px}
+.nav a:hover{color:var(--on-dark)}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:860px){.nav{display:none}.top .btn{margin-left:auto}}
+
+/* footer */
+.foot{background:var(--petrol-3);color:var(--on-dark-muted);font-size:15px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:40px}
+.foot h4{margin:0 0 12px;color:var(--on-dark);font-size:15px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot a{color:var(--on-dark-muted);text-decoration:none}
+.foot a:hover{color:var(--mint)}
+.foot .ftag{margin-top:14px;max-width:340px}
+.foot .legal{grid-column:1/-1;border-top:1px solid rgba(243,247,245,.1);padding-top:24px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:720px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* long-form legal pages */
+.doc{max-width:760px;margin:0 auto}
+.doc h1{font-size:clamp(34px,5vw,48px);margin-bottom:12px}
+.doc .meta{color:var(--muted);margin-bottom:40px}
+.doc h2{font-size:24px;margin:44px 0 12px}
+.doc p,.doc li{color:#25403F}
+.doc p+p{margin-top:14px}
+.doc ul{padding-left:22px;margin:12px 0}
+.doc li+li{margin-top:6px}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
